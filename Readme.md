@@ -30,9 +30,30 @@
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+## Letterbookd
+
+### Description
+
+This application serves as a book review system. I built this as a passion project, and a
+way to learn new programming langs/frameworks/dbms' listed below.
+I've used [openlibrary](https://openlibrary.org/) to populate the database with all of the book information.
 
 
-<!-- GETTING STARTED -->
+### Feature List
+
+- Login/Signup.
+- Search books within Letterbookd.
+- Add books to readlist.
+- Set status of readlist items (unread, reading, read)
+- Create rating/review of a book.
+- Add comments to reviews.
+- Like reviews.
+- View other user's reviews.
+- View other user's review comments.
+- Featured books.
+- Popular reviews (in the past week)
+
+
 ## Getting Started
 
 ### Prerequisites
