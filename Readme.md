@@ -47,11 +47,23 @@ Here's a blank template to get started: To avoid retyping too much info. Do a se
 
 ### Prerequisites
 
-This is an example of how to list things you need to use the software and how to install them.
+This project uses:
+- npm
+- next.js
+- Golang
+- MySQL
+- Docker
+
+
 * npm
   ```sh
-  npm install npm@latest -g
+  npm install; npm run dev;
   ```
+
+* go
+    ```sh
+    go get .; go run server/cmd/api/main.go
+    ```
 
 ### Installation
 
