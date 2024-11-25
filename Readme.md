@@ -21,16 +21,6 @@
 </div>
 
 
-## About The Project
-
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
-
-Here's a blank template to get started: To avoid retyping too much info. Do a search and replace with your text editor for the following: `lhoogenraad`, `letterbookd`, `twitter_handle`, `linkedin_username`, `email_client`, `le.o.n@outlook.com`, `project_title`, `project_description`
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
 ### Built With
 
 * [![Next][Next.js]][Next-url]
@@ -116,3 +106,5 @@ Leon Hoogenraad - le.o.n@outlook.com
 [Bootstrap-url]: https://getbootstrap.com
 [JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
 [JQuery-url]: https://jquery.com 
+[Golang.com]: https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge
+[Golang-url]: https://go.com
