@@ -3,6 +3,7 @@
   <a href="https://github.com/lhoogenraad/letterbookd">
     <img src="images/logo.png" alt="Logo" width="80" height="80">
   </a>
+<a id="readme-top"></a>
 
 <h3 align="center">Letterbookd</h3>
 
