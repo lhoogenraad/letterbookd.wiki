@@ -107,4 +107,6 @@ Leon Hoogenraad - le.o.n@outlook.com
 [JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
 [JQuery-url]: https://jquery.com 
 [Golang.com]: https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge
-[Golang-url]: https://go.com
+[Golang-url]: https://go.dev
+[MySQL.com]: https://shields.io/badge/MySQL-lightgrey?logo=mysql&style=plastic&logoColor=white&labelColor=blue
+[MySQL-url]: https://www.mysql.com/
